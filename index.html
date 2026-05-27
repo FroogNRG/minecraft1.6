@@ -1,86 +1,131 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <title>Página de Teste - GitHub Pages</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receita de Brownie</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
-            color: white;
-            text-align: center;
-        }
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
 
-        header {
-            padding: 40px 20px;
-        }
+    header {
+      background-color: #4b2c20;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
 
-        h1 {
-            margin-bottom: 10px;
-        }
+    main {
+      max-width: 900px;
+      margin: auto;
+      background-color: white;
+      padding: 25px;
+    }
 
-        p {
-            font-size: 18px;
-        }
+    img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
 
-        .card {
-            background: rgba(255,255,255,0.1);
-            padding: 30px;
-            border-radius: 10px;
-            width: 300px;
-            margin: 40px auto;
-            box-shadow: 0 0 20px rgba(0,0,0,0.3);
-        }
+    h2 {
+      color: #4b2c20;
+      margin-top: 30px;
+    }
 
-        button {
-            padding: 10px 20px;
-            border: none;
-            border-radius: 5px;
-            background-color: #00c9ff;
-            color: black;
-            font-weight: bold;
-            cursor: pointer;
-            transition: 0.3s;
-        }
+    ul, ol {
+      line-height: 1.8;
+    }
 
-        button:hover {
-            background-color: #92fe9d;
-        }
+    footer {
+      background-color: #4b2c20;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
 
-        footer {
-            margin-top: 50px;
-            padding: 20px;
-            font-size: 14px;
-            opacity: 0.8;
-        }
-    </style>
+    footer a {
+      color: #ffd27f;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
+
 <body>
 
-    <header>
-        <h1>Sou foda</h1>
-        <p>Isso mesmo eu sou foda</p>
-    </header>
+  <header>
+    <h1>Receita de Brownie</h1>
+    <p>Delicioso brownie caseiro com chocolate meio amargo e nozes</p>
+  </header>
 
-    <div class="card">
-        <h2>Interatividade</h2>
-        <p id="mensagem">Clique no botão abaixo.</p>
-        <button onclick="mostrarMensagem()">Clique aqui</button>
-    </div>
+  <main>
 
-    <footer>
-        Desenvolvido por ??? | Exemplo para aula
-    </footer>
+    <img 
+      src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=1200&auto=format&fit=crop" 
+      alt="Brownie de chocolate">
 
-    <script>
-        function mostrarMensagem() {
-            const elemento = document.getElementById("mensagem");
-            elemento.innerHTML = "🎉 Sua página está funcionando online!";
-        }
-    </script>
+    <h2>Ingredientes (8 porções)</h2>
+
+    <ul>
+      <li>6 colheres (sopa) bem cheias de margarina sem sal</li>
+      <li>3/4 xícara (chá) de achocolatado</li>
+      <li>1/2 xícara (chá) de chocolate em pó</li>
+      <li>1 e 1/4 xícara (chá) de farinha de trigo</li>
+      <li>2 xícaras (chá) de açúcar</li>
+      <li>4 ovos</li>
+      <li>2 pitadas de sal</li>
+      <li>1 colher (chá) de extrato ou essência de baunilha</li>
+      <li>1 tablete de chocolate meio amargo picado em cubinhos</li>
+      <li>1/2 xícara (chá) de nozes picadas ou castanhas de caju granuladas</li>
+    </ul>
+
+    <h2>Modo de Preparo</h2>
+
+    <ol>
+      <li>Misture os ovos e o açúcar.</li>
+
+      <li>
+        Em seguida, agregue todos os outros ingredientes até formar um creme uniforme.
+      </li>
+
+      <li>
+        Despeje em uma assadeira forrada com papel-manteiga e leve ao forno médio por 40 minutos.
+      </li>
+
+      <li>
+        O brownie estará pronto quando a parte de cima estiver levemente corada e,
+        ao espetar um palito, ele esteja levemente úmido.
+      </li>
+
+      <li>
+        Corte em quadrados ainda quente e sirva com uma bola de sorvete de creme.
+      </li>
+
+      <li>
+        Para descongelar, aqueça no micro-ondas em potência alta por 1 minuto.
+      </li>
+    </ol>
+
+  </main>
+
+  <footer>
+    Meu GitHub:
+    <a href="https://github.com/FroogNRG/minecraft1.6" target="_blank">
+      github.com/FroogNRG
+    </a>
+  </footer>
 
 </body>
 </html>
